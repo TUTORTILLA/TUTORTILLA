@@ -100,3 +100,8 @@ Fuera del desarrollo web, llevo alrededor de **1 año creando videojuegos en 3D*
     <img alt="pacman" src="https://raw.githubusercontent.com/joseluisgs/joseluisgs/output/pacman-contribution-graph.svg">
   </picture>
 </p>
+
+
+<p align="center">
+   <img src="https://raw.githubusercontent.com/joseluisgs/joseluisgs/output/github-contribution-grid-snake.svg" alt="snake">
+</p>
