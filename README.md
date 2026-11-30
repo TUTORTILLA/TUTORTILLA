@@ -88,20 +88,16 @@ Fuera del desarrollo web, llevo alrededor de **1 año creando videojuegos en 3D*
 
 <br/>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TUTORTILLA/TUTORTILLA/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TUTORTILLA/TUTORTILLA/output/pacman-contribution-graph.svg">
+    <img alt="pacman" src="https://raw.githubusercontent.com/TUTORTILLA/TUTORTILLA/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
+
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=TUTORTILLA&label=Visitas&color=7e22ce&style=flat-square" alt="Contador de visitas" />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fef3c7,35:7e22ce,70:1e3a8a,100:38bdf8&height=100&section=footer" width="100%" alt="Footer" />
 </div>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joseluisgs/joseluisgs/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joseluisgs/joseluisgs/output/pacman-contribution-graph.svg">
-    <img alt="pacman" src="https://raw.githubusercontent.com/joseluisgs/joseluisgs/output/pacman-contribution-graph.svg">
-  </picture>
-</p>
-
-
-<p align="center">
-   <img src="https://raw.githubusercontent.com/joseluisgs/joseluisgs/output/github-contribution-grid-snake.svg" alt="snake">
-</p>
